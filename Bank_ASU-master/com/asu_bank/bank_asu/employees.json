@@ -1,0 +1,69 @@
+{
+  "employees": [
+    {
+      "id": 6,
+      "firstName": "Ahmed",
+      "lastName": "Gohary",
+      "userName": "gohary",
+      "password": "gohary",
+      "telephoneNumber": 2546889,
+      "address": "123 Oak Street, Boston, MA 02108",
+      "position": "Senior Bank Manager",
+      "graduatedCollege": "Harvard Business School",
+      "yearOfGraduation": 2015,
+      "totalGrade": "A"
+    },
+    {
+      "id": 7,
+      "firstName": "Mohamed",
+      "lastName": "Ahmed",
+      "userName": "mohamed",
+      "password": "mohamed",
+      "telephoneNumber": 2546889,
+      "address": "456 Pine Avenue, Boston, MA 02109",
+      "position": "Financial Advisor",
+      "graduatedCollege": "Boston University",
+      "yearOfGraduation": 2017,
+      "totalGrade": "B"
+    },
+    {
+      "id": 8,
+      "firstName": "Ali",
+      "lastName": "Ahmed",
+      "userName": "Ali",
+      "password": "Ali",
+      "telephoneNumber": 2546889,
+      "address": "789 Maple Road, Cambridge, MA 02138",
+      "position": "Investment Analyst",
+      "graduatedCollege": "MIT",
+      "yearOfGraduation": 2018,
+      "totalGrade": "A"
+    },
+    {
+      "id": 9,
+      "firstName": "Maged",
+      "lastName": "Ahmed",
+      "userName": "maged",
+      "password": "maged",
+      "telephoneNumber": 2546889,
+      "address": "321 Elm Street, Brookline, MA 02445",
+      "position": "Risk Management Specialist",
+      "graduatedCollege": "Northeastern University",
+      "yearOfGraduation": 2016,
+      "totalGrade": "A"
+    },
+    {
+      "id": 10,
+      "firstName": "Laila",
+      "lastName": "Yousssef",
+      "userName": "laila",
+      "password": "laila",
+      "telephoneNumber": 2546889,
+      "address": "987 Birch Lane, Newton, MA 02458",
+      "position": "Compliance Officer",
+      "graduatedCollege": "Boston College",
+      "yearOfGraduation": 2019,
+      "totalGrade": "B"
+    }
+  ]
+}
